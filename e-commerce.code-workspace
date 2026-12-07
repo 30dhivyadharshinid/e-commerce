@@ -1,0 +1,28 @@
+{
+  "folders": [
+    {
+      "name": "e-commerce (Root)",
+      "path": "."
+    },
+    {
+      "name": "Frontend (React + Vite)",
+      "path": "./frontend"
+    },
+    {
+      "name": "Backend (Express API)",
+      "path": "./backend"
+    },
+    {
+      "name": "Database (SQLite)",
+      "path": "./database"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    },
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+  }
+}

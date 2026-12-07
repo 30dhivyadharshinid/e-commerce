@@ -1,0 +1,122 @@
+-- Curated starter catalog for VERVE E-Commerce
+INSERT OR IGNORE INTO products (name, slug, description, price, category, image_url, badge, rating, review_count, stock) VALUES
+  (
+    'Aether ANC Studio Headphones',
+    'aether-anc-studio-headphones',
+    'Wireless over-ear headphones with hybrid active noise cancellation, 45-hour battery life, memory-foam earcups, and lossless USB-C audio.',
+    249.00,
+    'Audio',
+    '/products/headphones.svg',
+    'Bestseller',
+    4.9,
+    312,
+    18
+  ),
+  (
+    'Chronos Minimalist Smartwatch',
+    'chronos-minimalist-smartwatch',
+    'Sapphire-glass AMOLED fitness and productivity watch with 10-day battery, titanium bezel, sleep tracking, and contactless NFC.',
+    199.00,
+    'Wearables',
+    '/products/smartwatch.svg',
+    'New',
+    4.8,
+    184,
+    24
+  ),
+  (
+    'Keyform 75% Mechanical Keyboard',
+    'keyform-75-mechanical-keyboard',
+    'Gasket-mounted CNC aluminum wireless mechanical keyboard with hot-swappable tactile switches and double-shot PBT keycaps.',
+    169.00,
+    'Workspace',
+    '/products/keyboard.svg',
+    'Editor Pick',
+    4.9,
+    245,
+    14
+  ),
+  (
+    'Lumina Architectural Desk Lamp',
+    'lumina-architectural-desk-lamp',
+    'Precision anodized aluminum LED task lamp with CRI 97+ glare-free lighting, stepless warmth control, and integrated USB-C port.',
+    129.00,
+    'Workspace',
+    '/products/lamp.svg',
+    '',
+    4.7,
+    98,
+    22
+  ),
+  (
+    'Pulse Portable Hi-Fi Speaker',
+    'pulse-portable-hifi-speaker',
+    '360-degree acoustic dispersion Bluetooth 5.3 speaker wrapped in woven acoustic fabric with IP67 waterproof rating.',
+    139.00,
+    'Audio',
+    '/products/speaker.svg',
+    'Popular',
+    4.8,
+    156,
+    30
+  ),
+  (
+    'Nomad Weatherproof Tech Backpack',
+    'nomad-weatherproof-tech-backpack',
+    '22L recycled ballistic nylon commuter pack with suspended 16-inch laptop sleeve, magnetic Fidlock buckles, and luggage pass-through.',
+    149.00,
+    'Accessories',
+    '/products/backpack.svg',
+    '',
+    4.8,
+    211,
+    16
+  ),
+  (
+    'BrewCraft Precision Pour-Over Kettle',
+    'brewcraft-precision-pour-over-kettle',
+    'Matte-black variable-temperature gooseneck electric kettle with PID thermal hold, stopwatch timer, and walnut handle accent.',
+    115.00,
+    'Home',
+    '/products/kettle.svg',
+    'Limited',
+    4.9,
+    134,
+    9
+  ),
+  (
+    'DockPro 10-in-1 Thunderbolt Hub',
+    'dockpro-10-in-1-thunderbolt-hub',
+    'Dual 4K 60Hz display hub with 100W power delivery, 2.5Gb Ethernet, UHS-II SD reader, and solid aluminum thermal chassis.',
+    159.00,
+    'Workspace',
+    '/products/hub.svg',
+    '',
+    4.6,
+    89,
+    27
+  ),
+  (
+    'Prism Polarized Sunglasses',
+    'prism-polarized-sunglasses',
+    'Hand-finished Italian bio-acetate frames with anti-reflective polarized lenses and collapsible vegan leather travel case.',
+    95.00,
+    'Accessories',
+    '/products/sunglasses.svg',
+    'Summer',
+    4.7,
+    76,
+    35
+  ),
+  (
+    'Terra Ceramic Travel Tumbler',
+    'terra-ceramic-travel-tumbler',
+    'Double-wall vacuum insulated 14oz stainless tumbler with true-taste ceramic interior coating and leakproof twist lid.',
+    38.00,
+    'Home',
+    '/products/tumbler.svg',
+    '',
+    4.8,
+    402,
+    50
+  );

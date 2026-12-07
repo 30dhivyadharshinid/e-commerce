@@ -1,0 +1,19 @@
+{
+  "name": "e-commerce-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack E-Commerce platform with React (Vite), Express, and SQLite",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm --prefix backend install --include=dev && npm --prefix frontend install --include=dev",
+    "build": "npm --prefix frontend run build",
+    "build:render": "npm --prefix backend install --omit=dev && npm --prefix frontend install --include=dev && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+  }
+}
